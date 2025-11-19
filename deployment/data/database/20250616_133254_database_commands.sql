@@ -1,0 +1,12 @@
+ALTER TABLE "myfirstmodule$attendance" DROP COLUMN "islatecomerc";
+ALTER TABLE "myfirstmodule$attendance" DROP COLUMN "overtime";
+ALTER TABLE "myfirstmodule$attendance" DROP COLUMN "workinghours";
+ALTER TABLE "myfirstmodule$attendance" DROP COLUMN "checkouttime";
+ALTER TABLE "myfirstmodule$attendance" DROP COLUMN "ishalfday";
+ALTER TABLE "myfirstmodule$attendance" ADD "markattendance" VARCHAR_IGNORECASE(7) NULL;
+DELETE FROM "mendixsystem$attribute"  WHERE "id" = '5525524c-4fc8-47ba-adc4-2a892dad4ebd';
+DELETE FROM "mendixsystem$attribute"  WHERE "id" = '5c052c11-3d48-408f-b736-e5cdee4130ff';
+DELETE FROM "mendixsystem$attribute"  WHERE "id" = '60ac4bf2-715d-412e-a201-c5d475e063db';
+DELETE FROM "mendixsystem$attribute"  WHERE "id" = 'a0e2d0ec-8f30-463f-8370-0a83d7d9b2f2';
+UPDATE "mendixsystem$attribute" SET "entity_id" = 'b7d25f51-30a5-4017-aa85-765a87455e5a', "attribute_name" = 'MarkAttendance', "column_name" = 'markattendance', "type" = 40, "length" = 7, "default_value" = '', "is_auto_number" = false WHERE "id" = '990c3e23-a0c1-484d-8e54-b6579f078811';
+UPDATE "mendixsystem$version" SET "versionnumber" = '4.2', "lastsyncdate" = '20250616 13:32:54';

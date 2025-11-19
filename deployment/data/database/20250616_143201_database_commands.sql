@@ -1,0 +1,16 @@
+ALTER TABLE "myfirstmodule$attendance" ADD "productivehours" DECIMAL(28, 8) NULL;
+ALTER TABLE "myfirstmodule$attendance" ADD "nonproductivehours" DECIMAL(28, 8) NULL;
+UPDATE "myfirstmodule$attendance" SET "nonproductivehours" = 0;
+ALTER TABLE "myfirstmodule$attendance" ADD "checkouttime" TIMESTAMP NULL;
+ALTER TABLE "myfirstmodule$attendance" ALTER COLUMN "markattendance" SET DATA TYPE VARCHAR_IGNORECASE(8);
+ALTER TABLE "myfirstmodule$attendance" ADD "overtime" DECIMAL(28, 8) NULL;
+ALTER TABLE "myfirstmodule$attendance" ADD "lunchbreakduration" DECIMAL(28, 8) NULL;
+ALTER TABLE "myfirstmodule$attendance" ADD "remarks" VARCHAR_IGNORECASE(200) NULL;
+UPDATE "mendixsystem$attribute" SET "entity_id" = 'b7d25f51-30a5-4017-aa85-765a87455e5a', "attribute_name" = 'MarkAttendance', "column_name" = 'markattendance', "type" = 40, "length" = 8, "default_value" = '', "is_auto_number" = false WHERE "id" = '990c3e23-a0c1-484d-8e54-b6579f078811';
+INSERT INTO "mendixsystem$attribute" ("id", "entity_id", "attribute_name", "column_name", "type", "length", "default_value", "is_auto_number") VALUES ('1ea11764-b504-4e20-826e-3e9955f71940', 'b7d25f51-30a5-4017-aa85-765a87455e5a', 'CheckOutTime', 'checkouttime', 20, 0, '', false);
+INSERT INTO "mendixsystem$attribute" ("id", "entity_id", "attribute_name", "column_name", "type", "length", "default_value", "is_auto_number") VALUES ('888f5310-e451-4767-9c29-1a8f2d97e259', 'b7d25f51-30a5-4017-aa85-765a87455e5a', 'LunchBreakDuration', 'lunchbreakduration', 5, 0, '', false);
+INSERT INTO "mendixsystem$attribute" ("id", "entity_id", "attribute_name", "column_name", "type", "length", "default_value", "is_auto_number") VALUES ('6557ca33-6d02-495f-b7ba-2a2a2d2c745d', 'b7d25f51-30a5-4017-aa85-765a87455e5a', 'OverTime', 'overtime', 5, 0, '', false);
+INSERT INTO "mendixsystem$attribute" ("id", "entity_id", "attribute_name", "column_name", "type", "length", "default_value", "is_auto_number") VALUES ('3748211c-eb57-49c2-af49-9a6a124fb0c9', 'b7d25f51-30a5-4017-aa85-765a87455e5a', 'ProductiveHours', 'productivehours', 5, 0, '', false);
+INSERT INTO "mendixsystem$attribute" ("id", "entity_id", "attribute_name", "column_name", "type", "length", "default_value", "is_auto_number") VALUES ('e76f8edd-295b-4080-8279-d91845641036', 'b7d25f51-30a5-4017-aa85-765a87455e5a', 'NonProductiveHours', 'nonproductivehours', 5, 0, '0', false);
+INSERT INTO "mendixsystem$attribute" ("id", "entity_id", "attribute_name", "column_name", "type", "length", "default_value", "is_auto_number") VALUES ('ce31a3ce-8915-4d05-a6dc-88920f6d11aa', 'b7d25f51-30a5-4017-aa85-765a87455e5a', 'Remarks', 'remarks', 30, 200, '', false);
+UPDATE "mendixsystem$version" SET "versionnumber" = '4.2', "lastsyncdate" = '20250616 14:32:01';

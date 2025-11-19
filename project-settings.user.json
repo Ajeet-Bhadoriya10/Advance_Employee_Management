@@ -1,0 +1,72 @@
+{
+  "serializationVersion": 2,
+  "settingsParts": [
+    {
+      "suppressions": [],
+      "suppressAppStoreWarnings": false,
+      "showSuppressionInfo": true,
+      "type": "Mendix.Modeler.Suppressions.SuppressionRules, Mendix.Modeler.Core, Version=9.24.23.0, Culture=neutral, PublicKeyToken=null"
+    },
+    {
+      "suppressions": [],
+      "disabledBestPractices": [],
+      "readRecommendations": [
+        {
+          "code": "MXP012",
+          "locationObjects": [
+            {
+              "uuid": "6a4b6a39-a5cd-4987-af1c-dabc34ae986c",
+              "fullPath": " (ActionActivity) < 14755fee-5ae4-4278-a3eb-cf9014edf5b3 (MicroflowObjectCollection) < MyFirstModule.Convert_NPE_To_PE"
+            },
+            {
+              "uuid": "f64c5a9f-17be-4e27-afd2-9084ba46f8dc",
+              "fullPath": " (ActionActivity) < 14755fee-5ae4-4278-a3eb-cf9014edf5b3 (MicroflowObjectCollection) < MyFirstModule.Convert_NPE_To_PE"
+            }
+          ]
+        },
+        {
+          "code": "MXP012",
+          "locationObjects": [
+            {
+              "uuid": "aea1b57f-941b-487f-838a-7b9432c99c78",
+              "fullPath": " (ActionActivity) < f8adea5e-5edc-44f7-9fee-ae19d1465dc7 (MicroflowObjectCollection) < MyFirstModule.AEM_Approve_Leave_Request"
+            },
+            {
+              "uuid": "068faf1e-244e-417c-b0ca-a2352a24913e",
+              "fullPath": " (ActionActivity) < f8adea5e-5edc-44f7-9fee-ae19d1465dc7 (MicroflowObjectCollection) < MyFirstModule.AEM_Approve_Leave_Request"
+            }
+          ]
+        },
+        {
+          "code": "MXP012",
+          "locationObjects": [
+            {
+              "uuid": "dc27377e-8a11-4fb5-96dc-6661bee93667",
+              "fullPath": " (ActionActivity) < 449b26cb-a855-4fe2-b5a7-28166a562983 (MicroflowObjectCollection) < MyFirstModule.AEM_Reject_Leave_Request"
+            },
+            {
+              "uuid": "754a2806-59da-451e-8396-6353097e9b4e",
+              "fullPath": " (ActionActivity) < 449b26cb-a855-4fe2-b5a7-28166a562983 (MicroflowObjectCollection) < MyFirstModule.AEM_Reject_Leave_Request"
+            }
+          ]
+        },
+        {
+          "code": "MXP007",
+          "locationObjects": [
+            {
+              "uuid": "7b4d4ccd-7ea9-422e-a512-324df6708a85",
+              "fullPath": "MyFirstModule.Attendance.Date"
+            },
+            {
+              "uuid": "dbd42873-793e-44c6-8cbd-aa7bb7b84b96",
+              "fullPath": " (ActionActivity) < e550c5aa-6dc2-401a-aa1c-88d8a87bb5ef (MicroflowObjectCollection) < MyFirstModule.AEM_FilterAttendanceByPeriod"
+            }
+          ]
+        }
+      ],
+      "suppressedRecommendations": [],
+      "hasShownRecommendationsNotificationForThisApp": true,
+      "type": "Mendix.Modeler.MxAssist.PerformanceBot.Serialization.Configuration.PerformanceBotConfiguration, Mendix.Modeler.MxAssist.PerformanceBot.Serialization, Version=9.24.23.0, Culture=neutral, PublicKeyToken=null"
+    }
+  ]
+}

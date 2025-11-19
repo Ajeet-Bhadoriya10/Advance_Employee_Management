@@ -1,0 +1,14 @@
+ALTER TABLE "myfirstmodule$checkattendance" RENAME TO "14c6c6185b3b431db378491b8fbba88b";
+ALTER TABLE "myfirstmodule$checkattendance_attendance" DROP CONSTRAINT "uniq_myfirstmodule$checkattendance_attendance_myfirstmodule$checkattendanceid";
+DROP INDEX "idx_myfirstmodule$checkattendance_attendance_myfirstmodule$attendance_myfirstmodule$checkattendance";
+ALTER TABLE "myfirstmodule$checkattendance_attendance" RENAME TO "2aa2ff64be7147ce996249e8f684bfdc";
+DELETE FROM "mendixsystem$entity"  WHERE "id" = 'd2adf312-b1d7-41d0-b2ff-b1a211075d47';
+DELETE FROM "mendixsystem$entityidentifier"  WHERE "id" = 'd2adf312-b1d7-41d0-b2ff-b1a211075d47';
+DELETE FROM "mendixsystem$sequence"  WHERE "attribute_id" IN ( SELECT "id" FROM "mendixsystem$attribute" WHERE "entity_id" = 'd2adf312-b1d7-41d0-b2ff-b1a211075d47' );
+DELETE FROM "mendixsystem$remote_primary_key"  WHERE "entity_id" = 'd2adf312-b1d7-41d0-b2ff-b1a211075d47';
+DELETE FROM "mendixsystem$attribute"  WHERE "entity_id" = 'd2adf312-b1d7-41d0-b2ff-b1a211075d47';
+DELETE FROM "mendixsystem$association"  WHERE "id" = 'aa9c552b-6132-43f4-be68-6e6fdf5bdd88';
+DELETE FROM "mendixsystem$unique_constraint"  WHERE "name" = 'uniq_myfirstmodule$checkattendance_attendance_myfirstmodule$checkattendanceid' AND "column_id" = 'b8eb434f-cb44-3a7e-a8a6-30c3630018c0';
+DROP TABLE "14c6c6185b3b431db378491b8fbba88b";
+DROP TABLE "2aa2ff64be7147ce996249e8f684bfdc";
+UPDATE "mendixsystem$version" SET "versionnumber" = '4.2', "lastsyncdate" = '20250619 13:01:32';
